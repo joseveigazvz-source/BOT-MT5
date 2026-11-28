@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filtro de privacidad"
+            android:textAppearance="?attr/textAppearanceHeadlineMedium" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Desactivado"
+            android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/toggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:text="Activar filtro"
+            android:textSize="18sp" />
+
+        <!-- ===== Filtro ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="1 · Filtro de pantalla"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <TextView
+            android:id="@+id/intensityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Intensidad: 55%" />
+
+        <SeekBar
+            android:id="@+id/intensitySeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:min="10" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Patrón de micro-rejilla" />
+
+        <RadioGroup
+            android:id="@+id/patternGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/patternNone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Solo oscurecer" />
+
+            <RadioButton
+                android:id="@+id/patternHorizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Líneas horizontales" />
+
+            <RadioButton
+                android:id="@+id/patternVertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Líneas verticales (contra quien está a tu lado)" />
+
+            <RadioButton
+                android:id="@+id/patternGrid"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rejilla" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/densityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Finura de la rejilla: 3 px" />
+
+        <SeekBar
+            android:id="@+id/densitySeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="10"
+            android:min="2" />
+
+        <!-- ===== Guardián ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="2 · Modo guardián (cámara frontal)"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Usa la cámara frontal para detectar caras. Si aparece una segunda cara mirando la pantalla, el móvil se pone en negro al instante. Todo se procesa en el propio móvil: no se guarda ni se envía ninguna imagen." />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/guardSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Tapar la pantalla si otra persona mira" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/emptySwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tapar también si yo no estoy mirando" />
+
+        <!-- ===== Consejos ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Consejos para que funcione mejor"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingMultiplier="1.2"
+            android:text="• Baja el brillo del móvil y usa modo oscuro: con poco brillo y bajo contraste, quien mira de lado o desde lejos ve mucho peor que tú, que estás cerca y de frente.\n• Usa la intensidad más alta con la que tú aún leas cómodo.\n• Las líneas verticales molestan más a quien está sentado a tu lado.\n• El modo guardián es la protección real: no depende del ángulo.\n• Puedes añadir el botón «Privacidad» a los ajustes rápidos (desliza desde arriba ▸ editar) para activarlo con un toque." />
+    </LinearLayout>
+</ScrollView>
